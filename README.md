@@ -20,7 +20,7 @@ Il ne fait ni facture ni encaissement : il note ce que vous avez reçu.
 
 *La fiche d'une commande et son avancement.*
 
-![Versements, carte Trello et message au client](captures/versements.png)
+![Versements et message au client](captures/versements.png)
 
 *Les versements reçus et le message à envoyer au client.*
 
